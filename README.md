@@ -44,6 +44,6 @@ I enjoy understanding how things work, solving real engineering problems, and bu
 
 **Web Performance**
 
-- [Making Blog Navigation Feel Instant](https://liudon.com/posts/hugo-blog-prefetch-practice/) (ZH)
-- [End-to-End Caching and CDN Invalidation](https://liudon.com/posts/hugo-blog-caching-and-cdn-sync/) (ZH)
-- [Building an Observability System with GA4](https://liudon.com/posts/hugo-blog-ga4-observability/) (ZH)
+- [Making Pages Open Instantly with Prefetch & Speculation Rules](https://liudon.com/en/posts/hugo-blog-prefetch-practice/) · [中文](https://liudon.com/posts/hugo-blog-prefetch-practice/)
+- [Full-Path Caching & Artifact-Diff CDN Sync](https://liudon.com/en/posts/hugo-blog-caching-and-cdn-sync/) · [中文](https://liudon.com/posts/hugo-blog-caching-and-cdn-sync/)
+- [Measuring Real Speed & Engagement with GA4](https://liudon.com/en/posts/hugo-blog-ga4-observability/) · [中文](https://liudon.com/posts/hugo-blog-ga4-observability/)
