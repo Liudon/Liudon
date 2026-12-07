@@ -1,6 +1,6 @@
 # Hi, I'm Liudon 👋
 
-Go backend developer, independent builder, and technical blogger since 2011.
+Backend developer, independent builder, and technical blogger since 2011.
 
 I enjoy understanding how things work, solving real engineering problems, and building useful tools.
 
